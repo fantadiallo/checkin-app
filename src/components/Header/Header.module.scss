@@ -1,0 +1,61 @@
+@use '../../styles/_variables.scss' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+  backdrop-filter: saturate(180%) blur(6px);
+}
+
+.navContainer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  height: 72px;
+  width: min(100%, 920px);
+  margin: 0 auto;
+  padding: 0 var(--safe-pad);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.brandName {
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: .2px;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  color: $muted;
+  font-weight: 500;
+}
+
+.navLinks {
+  display: flex;
+  gap: 10px;
+}
+
+.navLink {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #f2f3f5;
+  border: 1px solid rgba(0,0,0,.06);
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+
+  // allow button styling reuse
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-width: 1px;
+}
