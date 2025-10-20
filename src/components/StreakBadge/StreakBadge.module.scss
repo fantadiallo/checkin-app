@@ -1,0 +1,28 @@
+@use '../../styles/_variables.scss' as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #fff3e0, #ffe0b2);
+  color: #d35400;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+  transition: transform 0.25s ease;
+}
+
+.badge:hover {
+  transform: scale(1.05);
+}
+
+.icon {
+  font-size: 1.2rem;
+}
+
+.text {
+  font-size: 0.95rem;
+}
