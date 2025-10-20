@@ -1,0 +1,75 @@
+@use '../../styles/variables' as *;
+
+.settings {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  display: grid;
+  gap: 1.5rem;
+  color: $ink;
+  background-color: $bg;
+
+  @media (min-width: 768px) {
+    padding: 2rem 1.5rem;
+  }
+}
+
+.form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.95rem;
+  color: $muted;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: $radius;
+  border: 1px solid lighten($muted, 30%);
+  background: #fff;
+  font-size: 0.95rem;
+  color: $ink;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+  outline: none;
+}
+
+.input:focus,
+.select:focus {
+  border-color: $accent;
+  box-shadow: 0 0 0 3px rgba($accent, 0.25);
+}
+
+.button {
+  appearance: none;
+  border: none;
+  background: $accent;
+  color: #fff;
+  padding: 0.65rem 0.9rem;
+  border-radius: $radius;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.06s ease, opacity 0.12s ease, box-shadow 0.12s ease;
+  box-shadow: $shadow;
+}
+
+.button:hover {
+  opacity: 0.95;
+  box-shadow: 0 8px 24px rgba($accent, 0.25);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.status {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: $ink;
+  text-align: center;
+}
