@@ -1,8 +1,5 @@
 @use './_variables.scss';
 
-
-@use './_variables.scss' as *;
-
 :root { --safe-pad: clamp(16px, 4vw, 28px); }
 
 * { box-sizing: border-box; }
