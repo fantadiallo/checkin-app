@@ -1,0 +1,185 @@
+@use '../../styles/variables' as *;
+
+.dashboard {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  display: grid;
+  gap: 1.5rem;
+  color: $ink;
+  background-color: $bg;
+
+  @media (min-width: 768px) {
+    padding: 2rem 1.5rem;
+  }
+}
+
+.pairContext {
+  text-align: center;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.goal {
+  font-weight: 600;
+  font-size: 1rem;
+  color: $ink;
+}
+
+.friend {
+  color: $muted;
+  font-size: 0.95rem;
+}
+
+.streakWrap {
+  text-align: center;
+}
+
+.cardBody {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.messageText {
+  line-height: 1.5;
+  color: $ink;
+}
+
+.messageEm {
+  font-style: italic;
+  color: $muted;
+}
+
+.checkinForm {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.moodRow {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.moodBtn {
+  font-size: 1.5rem;
+  line-height: 1;
+  background: transparent;
+  border: 1px solid lighten($muted, 30%);
+  border-radius: $radius;
+  cursor: pointer;
+  padding: 0.4rem 0.6rem;
+  transition: transform 0.06s ease, border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.moodBtn[aria-pressed='true'] {
+  background: lighten($accent, 45%);
+  border-color: $accent;
+  transform: translateY(-1px);
+}
+
+.input,
+.actionInput {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border-radius: $radius;
+  border: 1px solid lighten($muted, 30%);
+  background: #fff;
+  outline: none;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+  font-size: 0.95rem;
+  color: $ink;
+}
+
+.input:focus,
+.actionInput:focus {
+  border-color: $accent;
+  box-shadow: 0 0 0 3px rgba($accent, 0.25);
+}
+
+.accountability {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: $ink;
+}
+
+.submitRow {
+  margin-top: 0.25rem;
+}
+
+.submitBtn {
+  appearance: none;
+  border: none;
+  background: $accent;
+  color: #fff;
+  padding: 0.65rem 0.9rem;
+  border-radius: $radius;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.06s ease, opacity 0.12s ease, box-shadow 0.12s ease;
+  box-shadow: $shadow;
+}
+
+.submitBtn:hover {
+  opacity: 0.95;
+  box-shadow: 0 8px 24px rgba($accent, 0.25);
+}
+
+.submitBtn:active {
+  transform: translateY(1px);
+}
+
+.status {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: $ink;
+  text-align: center;
+}
+
+.checkinsWrap {
+  margin-top: 0.25rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.checkinsTitle {
+  font-weight: 600;
+  font-size: 1rem;
+  color: $ink;
+}
+
+.checkinItem {
+  font-size: 0.97rem;
+  color: $ink;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: $radius;
+  background: lighten($bg, 5%);
+  font-size: 0.85rem;
+}
+
+.badgeDone {
+  background: lighten($accent, 42%);
+  color: darken($accent, 25%);
+}
+
+.badgePending {
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.link {
+  color: $accent;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
