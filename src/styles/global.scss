@@ -1,0 +1,22 @@
+@use './_variables.scss';
+
+
+@use './_variables.scss' as *;
+
+:root { --safe-pad: clamp(16px, 4vw, 28px); }
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: $ink;
+  background: $bg;
+}
+
+.container {
+  width: min(100%, 920px);
+  margin: 0 auto;
+  padding: 0 var(--safe-pad);
+}
